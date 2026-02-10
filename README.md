@@ -32,7 +32,7 @@ Para acessar o projeto, siga os passos abaixo:
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/todolist.git
+   git clone https://github.com/Feliips/java-todolist.git
    ```
 2. Navegue até o diretório do projeto:
    ```bash
@@ -60,7 +60,7 @@ Para acessar o projeto, siga os passos abaixo:
    ```
 2. Clone o repositório e navegue até o diretório do projeto:
    ```bash
-   git clone https://github.com/seu-usuario/todolist.git
+   git clone https://github.com/Feliips/java-todolist.git
    cd todolist
    ```
 3. Execute o projeto com o Maven:
