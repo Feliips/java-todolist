@@ -1,0 +1,25 @@
+# Ignorar diretórios e arquivos desnecessários
+/target/
+/.idea/
+/.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Arquivos gerados automaticamente pelo Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignorar arquivos de cache e configurações locais
+.sts4-cache
+.springBeans
+.settings/
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de ambiente
+/.env
